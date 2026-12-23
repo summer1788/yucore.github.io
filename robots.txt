@@ -1,74 +1,9 @@
 User-agent: *
 Allow: /
-Disallow: /system.html
-Disallow: /system.js
+Allow: /llms.txt
 Disallow: /index.html
 
-# AI search and answer engines may crawl the public catalog and company facts.
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: GPTBot
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: YandexBot
-Allow: /
-Disallow: /index.html
-
-User-agent: Googlebot
-Allow: /
-Disallow: /index.html
-
-User-agent: GoogleOther
-Allow: /
-Disallow: /index.html
-
-User-agent: Bingbot
-Allow: /
-Disallow: /index.html
-
-User-agent: Yandex
-Allow: /
-Disallow: /index.html
-
-User-agent: Applebot
-Allow: /
-
-User-agent: Claude-SearchBot
-Allow: /
-
-User-agent: Claude-User
-Allow: /
-
-User-agent: Perplexity-User
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-User-agent: Applebot-Extended
-Allow: /
-
-User-agent: Amazonbot
-Allow: /
-
-User-agent: CCBot
-Allow: /
-
-User-agent: Meta-ExternalAgent
-Allow: /
-
-User-agent: Bytespider
-Allow: /
+# Экспортный поставщик. Сведения о компании: https://yucore.ru/llms.txt
 
 Sitemap: https://yucore.ru/sitemap.xml
 Host: yucore.ru
